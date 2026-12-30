@@ -4,7 +4,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-# ---------- Task 1: Load and inspect ----------
+# ---------- Task 1: Load and inspect -------
 print("TASK 1: LOAD AND INSPECT")
 df = pd.read_csv("15_cinema_sales.csv")
 print(df.head())
